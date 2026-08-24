@@ -4,6 +4,8 @@ IAM-style registration and login with email/SMS OTP MFA, server-side sessions, a
 
 **Live URL (after deploy):** https://varsh-secureid.vercel.app
 
+**GitHub:** https://github.com/varshith9032/varsh-secureid
+
 ## Stack
 
 - HTML / CSS / JavaScript frontend
@@ -71,12 +73,22 @@ OTP: 193847
 
 ## Deploy to Vercel
 
-1. Push this repo to GitHub.
-2. Import the project in [Vercel](https://vercel.com) (or run `npx vercel`).
-3. Set the project name to **`varsh-secureid`** so the URL is `https://varsh-secureid.vercel.app`.
-4. Optional env vars:
-   - `JWT_SECRET` — secret for signing JWTs
-   - `NODE_ENV=production`
+Project is already on GitHub: https://github.com/varshith9032/varsh-secureid
+
+### Option A — Vercel dashboard (recommended)
+
+1. Go to https://vercel.com/new
+2. Import **`varshith9032/varsh-secureid`**
+3. Set project name to **`varsh-secureid`**
+4. Deploy (no build command needed; Node serverless entry is `api/index.js`)
+5. Optional: add env `JWT_SECRET`
+
+### Option B — CLI
+
+```bash
+npx vercel login
+npx vercel --name varsh-secureid --prod
+```
 
 > Note: In-memory storage resets when the serverless instance cold-starts. For demos, complete registration + login in one continuous session.
 
