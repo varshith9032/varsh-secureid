@@ -216,6 +216,7 @@
         step: 1,
         html: `
           <button class="back-btn hide-desktop" type="button" data-back="login" aria-label="Back">${ICONS.back}</button>
+          <div class="register-grid">
             <div>
               <h1 class="screen-title left-title">Create your account</h1>
               <p class="screen-sub left-sub">Let's get you started</p>
